@@ -275,21 +275,23 @@ Load Banking Data (Branches, Products, Accounts, Transactions, Loans, Targets)
 <div align="center">
 
 ### 💰 Page 1 — Deposits vs Targets
-<img src="images/page1_deposits_vs_targets.png" alt="Deposits vs Targets" width="100%" />
+<img width="1327" height="741" alt="page 1 Deposits vs Targets" src="https://github.com/user-attachments/assets/e0c22d32-d96e-4ef5-8f98-bdce296e06d4" />
 
 *Deposit KPIs, monthly actual vs target, deposit trend, product mix, map and branch table*
 
 <br/>
 
 ### 🏠 Page 2 — Loan Portfolio
-<img src="images/page2_loan_portfolio.png" alt="Loan Portfolio" width="100%" />
+<img width="1321" height="745" alt="page 2 Loan Portfolio" src="https://github.com/user-attachments/assets/4a292ecf-9f9c-42f9-ad74-fda8e89c6a77" />
+
 
 *Loan KPIs, product treemap, outstanding amount, EMI trend, NPA map, loan status and loan matrix*
 
 <br/>
 
 ### 🏢 Page 3 — Branch Performance
-<img src="images/page3_branch_performance.png" alt="Branch Performance" width="100%" />
+<img width="1321" height="741" alt="page 3 Branch Performance" src="https://github.com/user-attachments/assets/51c9dea0-c300-4f95-9096-ad3cd0190893" />
+
 
 *Branch KPIs, best branch, deposit band map, transactions trend, branch types and scorecard*
 
